@@ -4,9 +4,9 @@ import { SECTION_KEYS, type Resume } from "./schema";
 export function sampleResume(): Resume {
   return {
     basics: {
-      name: "Aarav Sharma",
+      name: "",
       title: "Full-Stack Developer · B.Tech CSE",
-      email: "aarav.sharma@example.com",
+      email: "",
       phone: "+91 98765 43210",
       location: "Bhopal, MP",
       links: [
